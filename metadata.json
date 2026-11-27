@@ -1,0 +1,6 @@
+{
+  "name": "DocuFlow Studio",
+  "description": "All-in-one PDF and File Converter with AI-powered Audio to Text transcription and multi-format document export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
